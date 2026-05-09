@@ -1,50 +1,80 @@
-# Welcome to your Expo app 👋
+# React Native Authentication UI
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern mobile authentication screen built using **React Native** and **Expo** inspired by a Dribbble design.
 
-## Get started
+## Features
 
-1. Install dependencies
+* Custom app logo section
+* Sign in heading and subheading
+* Email input field
+* Password input field
+* Show/Hide password functionality
+* Sign In button
+* Social login buttons
+* Sign Up and Forgot Password actions
+* Responsive mobile layout
+* Built only with core React Native components
 
-   ```bash
-   npm install
-   ```
+## Tech Stack
 
-2. Start the app
+* React Native
+* Expo
+* JavaScript
+* Expo Vector Icons (`Ionicons`)
 
-   ```bash
-   npx expo start
-   ```
+## Screenshot
 
-In the output, you'll find options to open the app in a
+![App Screenshot](Screenshot.jpeg)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Installation
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+Clone the repository:
 
 ```bash
-npm run reset-project
+git clone <your-repository-link>
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Move into the project folder:
 
-## Learn more
+```bash
+cd <project-folder-name>
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Install dependencies:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npm install
+```
 
-## Join the community
+Start the Expo development server:
 
-Join our community of developers creating universal apps.
+```bash
+npx expo start
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Scan the QR code using the Expo Go app on your mobile device.
+
+## Project Structure
+
+```bash
+app/
+ └── index.tsx
+ └── logo.tsx
+
+
+```
+
+## Assignment Objective
+
+This project was created to practice:
+
+* React Native layouts
+* Mobile UI structuring
+* Component organization
+* Styling using StyleSheet
+* Building responsive authentication screens
+
+## Design Reference
+
+Dribbble Inspiration:
+https://dribbble.com/shots/24783022-osler-AI-Telehealth-Telemedicine-App-Sign-In-Sign-Up-UI
